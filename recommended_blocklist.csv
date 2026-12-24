@@ -1,0 +1,7 @@
+source_ip,severity,evidence_summary,review_status
+203.0.113.10,Critical,port scan; repeated failed connections; 12 failed logins,Pending analyst review (not blocked)
+203.0.113.20,Critical,suspicious port access; 8 failed logins,Pending analyst review (not blocked)
+203.0.113.30,Critical,repeated failed connections; 15 failed logins,Pending analyst review (not blocked)
+198.51.100.50,High,14 failed logins,Pending analyst review (not blocked)
+203.0.113.11,High,port scan; repeated failed connections; 2 failed logins,Pending analyst review (not blocked)
+203.0.113.12,High,port scan; repeated failed connections,Pending analyst review (not blocked)

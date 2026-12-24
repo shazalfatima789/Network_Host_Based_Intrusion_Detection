@@ -1,0 +1,12 @@
+incident_id,source_ip,network_risk,risk_score,suspicious_records,failed_logins,host_risk,network_first_seen,host_first_failure,network_suspicious,host_suspicious,time_gap_minutes,severity,incident_type
+INC-001,203.0.113.10,High,75,60,12,High,2026-12-01 09:30:00,2026-12-01 09:33:00,True,True,3.0,Critical,Correlated Network and Host Attack
+INC-002,203.0.113.20,Medium,30,50,8,Medium,2026-12-01 11:20:00,2026-12-01 11:40:00,True,True,20.0,Critical,Correlated Network and Host Attack
+INC-003,203.0.113.30,Medium,25,40,15,High,2026-12-01 15:00:00,2026-12-01 15:05:00,True,True,5.0,Critical,Correlated Network and Host Attack
+INC-004,198.51.100.50,Low,0,0,14,High,,2026-12-01 12:20:00,False,True,,High,Host-Only Failed Login Activity
+INC-005,203.0.113.11,High,75,60,2,Low,2026-12-01 10:40:00,2026-12-01 10:44:00,True,False,4.0,High,Network-Only Suspicious Activity
+INC-006,203.0.113.12,High,75,60,0,Low,2026-12-01 11:50:00,,True,False,,High,Network-Only Suspicious Activity
+INC-007,198.51.100.40,Medium,30,45,0,Low,2026-12-01 13:20:00,,True,False,,Medium,Network-Only Suspicious Activity
+INC-008,198.51.100.41,Medium,30,45,0,Low,2026-12-01 14:20:00,,True,False,,Medium,Network-Only Suspicious Activity
+INC-009,198.51.100.51,Low,0,0,6,Medium,,2026-12-01 13:40:00,False,True,,Medium,Host-Only Failed Login Activity
+INC-010,203.0.113.21,Medium,30,50,0,Low,2026-12-01 12:40:00,,True,False,,Medium,Network-Only Suspicious Activity
+INC-011,203.0.113.31,Medium,25,40,0,Low,2026-12-01 15:40:00,,True,False,,Medium,Network-Only Suspicious Activity

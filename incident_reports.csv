@@ -1,0 +1,12 @@
+incident_id,source_ip,incident_type,severity,evidence_summary,recommended_action
+INC-001,203.0.113.10,Correlated Network and Host Attack,Critical,port scan; repeated failed connections; 12 failed logins,Investigate immediately and preserve logs
+INC-002,203.0.113.20,Correlated Network and Host Attack,Critical,suspicious port access; 8 failed logins,Investigate immediately and preserve logs
+INC-003,203.0.113.30,Correlated Network and Host Attack,Critical,repeated failed connections; 15 failed logins,Investigate immediately and preserve logs
+INC-004,198.51.100.50,Host-Only Failed Login Activity,High,14 failed logins,Investigate on priority
+INC-005,203.0.113.11,Network-Only Suspicious Activity,High,port scan; repeated failed connections; 2 failed logins,Investigate on priority
+INC-006,203.0.113.12,Network-Only Suspicious Activity,High,port scan; repeated failed connections,Investigate on priority
+INC-007,198.51.100.40,Network-Only Suspicious Activity,Medium,high traffic,Monitor and review
+INC-008,198.51.100.41,Network-Only Suspicious Activity,Medium,high traffic,Monitor and review
+INC-009,198.51.100.51,Host-Only Failed Login Activity,Medium,6 failed logins,Monitor and review
+INC-010,203.0.113.21,Network-Only Suspicious Activity,Medium,suspicious port access,Monitor and review
+INC-011,203.0.113.31,Network-Only Suspicious Activity,Medium,repeated failed connections,Monitor and review

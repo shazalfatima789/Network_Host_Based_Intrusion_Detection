@@ -1,0 +1,9 @@
+test_name,result,detail
+Dataset has 1500 network records,PASS,1500 records
+Port scan detection,PASS,180/180 records detected
+Normal traffic false positives,PASS,0/1050 flagged
+Category match with ground truth,PASS,100.00%
+Critical rule: both conditions required,PASS,3 critical IPs
+One-sided activity is never Critical,PASS,8 one-sided IPs
+Modified evidence fails verification,PASS,Tampered copy rejected
+Original evidence passes verification,PASS,9 files verified

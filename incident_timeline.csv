@@ -1,0 +1,16 @@
+start_time,end_time,incident_id,source_ip,source,event,event_count,severity
+2026-12-01 09:30:00,2026-12-01 09:30:59,INC-001,203.0.113.10,Network,Port Scan,60,Critical
+2026-12-01 09:33:00,2026-12-01 09:35:45,INC-001,203.0.113.10,Host,Failed Logins,12,Critical
+2026-12-01 10:40:00,2026-12-01 10:40:59,INC-005,203.0.113.11,Network,Port Scan,60,High
+2026-12-01 10:44:00,2026-12-01 10:44:15,INC-005,203.0.113.11,Host,Failed Logins,2,High
+2026-12-01 11:20:00,2026-12-01 11:36:20,INC-002,203.0.113.20,Network,Suspicious Port,50,Critical
+2026-12-01 11:40:00,2026-12-01 11:41:45,INC-002,203.0.113.20,Host,Failed Logins,8,Critical
+2026-12-01 11:50:00,2026-12-01 11:50:59,INC-006,203.0.113.12,Network,Port Scan,60,High
+2026-12-01 12:20:00,2026-12-01 12:23:15,INC-004,198.51.100.50,Host,Failed Logins,14,High
+2026-12-01 12:40:00,2026-12-01 12:56:20,INC-010,203.0.113.21,Network,Suspicious Port,50,Medium
+2026-12-01 13:20:00,2026-12-01 13:20:44,INC-007,198.51.100.40,Network,High Traffic,45,Medium
+2026-12-01 13:40:00,2026-12-01 13:41:15,INC-009,198.51.100.51,Host,Failed Logins,6,Medium
+2026-12-01 14:20:00,2026-12-01 14:20:44,INC-008,198.51.100.41,Network,High Traffic,45,Medium
+2026-12-01 15:00:00,2026-12-01 15:03:15,INC-003,203.0.113.30,Network,Repeated Failed Connections,40,Critical
+2026-12-01 15:05:00,2026-12-01 15:08:30,INC-003,203.0.113.30,Host,Failed Logins,15,Critical
+2026-12-01 15:40:00,2026-12-01 15:43:15,INC-011,203.0.113.31,Network,Repeated Failed Connections,40,Medium
